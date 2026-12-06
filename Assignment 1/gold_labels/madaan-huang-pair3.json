@@ -1,0 +1,21 @@
+{
+  "pair_id": "madaan-huang-pair3",
+  "domain": "Computer science / natural language processing",
+  "paper_a": {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, Peter Clark",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2303.17651"
+  },
+  "paper_b": {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2310.01798"
+  },
+  "conflicting_claim": "Whether an LLM can reliably improve its own initial outputs by generating and using its own feedback without external feedback.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Madaan et al. (2023), Abstract and Sections 2–3: defines Self-Refine as a loop in which the same LLM generates an output, gives feedback on it and revises it; evaluates seven diverse tasks and reports an average improvement of about 20% absolute.",
+  "evidence_b": "Huang et al. (2024), Sections 2–3, especially Table 1 and Tables 3–6: defines intrinsic self-correction as correction without external feedback, evaluates reasoning tasks and reports that accuracy can decrease after self-correction; Section 2 also discusses Self-Refine and prompt-design limitations.",
+  "explanation": "Madaan et al. evaluate a broad self-feedback-and-refinement framework across heterogeneous generation tasks and report average improvements. Huang et al. focus specifically on intrinsic self-correction of reasoning and find that it often fails or degrades performance without external feedback. The findings are not a clean direct contradiction because the task mix, definition of success, and evaluation settings differ. The useful conflict is a scope mismatch: gains on selected generation/refinement tasks do not establish reliable self-correction of reasoning."
+}

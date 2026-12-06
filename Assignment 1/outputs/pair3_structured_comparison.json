@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair3",
+  "strategy": "structured_comparison",
+  "provider": "ollama",
+  "model": "qwen3:4b",
+  "conflicting_claim": "Self-Refine improves task performance by about 2:0% absolute on average across seven diverse tasks, with outputs preferred by humans and automatic metrics.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A describes Self-Refine as an iterative process with self-feedback, while Paper B focuses on intrinsic self-correction without external feedback. The key difference lies in whether feedback is provided by the model itself (Paper A) or the model attempts to correct its own response without external input (Paper B). This distinction defines the scope of the self-correction mechanism, not a direct contradiction in results."
+}

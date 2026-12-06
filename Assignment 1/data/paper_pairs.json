@@ -1,0 +1,59 @@
+{
+  "pair1": {
+    "domain": "Computer science / natural language processing",
+    "paper_a": {
+      "title": "Emergent Abilities of Large Language Models",
+      "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+      "year": 2022,
+      "doi_or_url": "https://arxiv.org/abs/2206.07682",
+      "pdf_url": "https://arxiv.org/pdf/2206.07682",
+      "abstract": "Scaling up language models has been shown to predictably improve performance and sample efficiency on a wide range of downstream tasks. This paper discusses an unpredictable phenomenon referred to as emergent abilities of large language models. An ability is considered emergent if it is not present in smaller models but is present in larger models; such abilities cannot be predicted simply by extrapolating performance from smaller models. The existence of such emergence implies that additional scaling could further expand the range of capabilities of language models."
+    },
+    "paper_b": {
+      "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+      "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+      "year": 2023,
+      "doi_or_url": "https://arxiv.org/abs/2304.15004",
+      "pdf_url": "https://arxiv.org/pdf/2304.15004",
+      "abstract": "Recent work claims that large language models display emergent abilities: abilities not present in smaller-scale models but present in larger-scale models. This paper presents an alternative explanation: for a particular task and model family, apparent emergence can arise from the researcher’s choice of metric rather than fundamental changes in model behavior with scale. Nonlinear or discontinuous metrics produce apparent emergence, whereas linear or continuous metrics produce smooth, predictable changes. The authors test predictions using InstructGPT/GPT-3 tasks, a meta-analysis of BIG-Bench, and vision tasks, and find evidence that alleged emergent abilities can disappear under different metrics or better statistics."
+    }
+  },
+  "pair2": {
+    "domain": "Computer science / cognitive science",
+    "paper_a": {
+      "title": "Theory of Mind May Have Spontaneously Emerged in Large Language Models",
+      "authors": "Michal Kosinski",
+      "year": 2023,
+      "doi_or_url": "https://arxiv.org/abs/2302.02083v1",
+      "pdf_url": "https://arxiv.org/pdf/2302.02083v1",
+      "abstract": "In this initial version, Kosinski administers classic false-belief tasks to language models. Models published before 2022 show virtually no ability to solve the tasks. The January 2022 GPT-3 version (davinci-002) solves 70% of the tasks, while the November 2022 version (davinci-003) solves 93%. The author suggests that Theory-of-Mind-like ability may have emerged as a by-product of improving language skills."
+    },
+    "paper_b": {
+      "title": "Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks",
+      "authors": "Tomer Ullman",
+      "year": 2023,
+      "doi_or_url": "https://arxiv.org/abs/2302.08399v1",
+      "pdf_url": "https://arxiv.org/pdf/2302.08399v1",
+      "abstract": "The paper examines a purported success case in Theory-of-Mind evaluation and shows that small variations that maintain the principles of Theory of Mind can reverse the results. It argues that evaluation of intuitive psychology in language models should use a skeptical default and that outlying failure cases should outweigh average success rates."
+    }
+  },
+  "pair3": {
+    "domain": "Computer science / natural language processing",
+    "paper_a": {
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, Peter Clark",
+      "year": 2023,
+      "doi_or_url": "https://arxiv.org/abs/2303.17651",
+      "pdf_url": "https://arxiv.org/pdf/2303.17651",
+      "abstract": "The paper introduces Self-Refine, an iterative approach in which an LLM generates an initial output, provides feedback on that output, and refines it. It requires no supervised training data, additional training, or reinforcement learning. Evaluated across seven diverse tasks, from dialogue response generation to mathematical reasoning, outputs with Self-Refine are preferred by humans and automatic metrics over one-step outputs, with an average improvement of about 20% absolute in task performance."
+    },
+    "paper_b": {
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "authors": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou",
+      "year": 2024,
+      "doi_or_url": "https://arxiv.org/abs/2310.01798",
+      "pdf_url": "https://arxiv.org/pdf/2310.01798",
+      "abstract": "The paper studies intrinsic self-correction, where an LLM attempts to correct its initial response using only its own capabilities and no external feedback. In reasoning tasks, the authors find that LLMs struggle to self-correct and that performance can degrade after self-correction. The paper distinguishes this setting from correction supported by external feedback."
+    }
+  }
+}

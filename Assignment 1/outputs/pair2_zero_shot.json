@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair2",
+  "strategy": "zero_shot",
+  "provider": "ollama",
+  "model": "qwen3:4b",
+  "conflicting_claim": "Theory-of-Mind-like ability may have emerged as a by-product of improving language skills",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A reports that GPT-3 versions from January and November 2022 solved 70% and 93% of false-belief tasks, suggesting Theory-of-Mind emergence. Paper B challenges this by showing that minor task alterations can reverse results, implying the initial success is not robust. The disagreement centers on the methodology used to evaluate Theory-of: Paper A uses a specific task set, while Paper B highlights the sensitivity of results to task design, indicating that the evaluation approach differs significantly."
+}

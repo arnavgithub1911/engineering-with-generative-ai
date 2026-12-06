@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair1",
+  "strategy": "structured_comparison",
+  "provider": "ollama",
+  "model": "qwen3:4b",
+  "conflicting_claim": "Emergent abilities of large language models are not present in smaller models but are present in larger models",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A defines emergent abilities as capabilities not present in smaller models but present in larger models, which cannot be predicted by extrapolation. Paper B argues that apparent emergence is a metric artifact rather than a fundamental capability change, suggesting that the same abilities may not persist across different metrics. The disagreement stems from how 'emergent abilities' are defined and measured, not from contradictory results or methods."
+}

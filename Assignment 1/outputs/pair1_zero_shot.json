@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair1",
+  "strategy": "zero_shot",
+  "provider": "ollama",
+  "model": "qwen3:4b",
+  "conflicting_claim": "Emergent abilities of large language models are not a real phenomenon but an artifact of metric choice",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A claims that emergent abilities are real, unpredictable phenomena that appear in larger models but not smaller ones. Paper B argues that what appears as emerg. abilities is actually a result of metric choice, where nonlinear metrics create the illusion of emergence while linear metrics show smooth scaling. The disagreement centers on whether emergence is a fundamental capability shift or a metric artifact, not a contradiction in scope or results."
+}

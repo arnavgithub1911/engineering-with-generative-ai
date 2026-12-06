@@ -1,0 +1,21 @@
+{
+  "pair_id": "wei-schaeffer-pair1",
+  "domain": "Computer science / natural language processing",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Whether the sharp, threshold-like appearance of some large-language-model capabilities is evidence of genuinely emergent abilities caused by scaling, or can be explained by evaluation metrics and statistical choices.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Wei et al. (2022), Section 2 defines an emergent ability as absent in smaller models but present in larger ones; Section 3 and the paper’s task examples discuss threshold-like performance across model scale.",
+  "evidence_b": "Schaeffer et al. (2023), Section 2 and Figure 2 present the metric-choice explanation; Sections 3–4 test it on InstructGPT/GPT-3 tasks and BIG-Bench, showing that the appearance of emergence changes under continuous metrics and alternative statistics.",
+  "explanation": "The papers interpret the same broad phenomenon—sharp capability gains with increasing model scale—differently. Wei et al. treat these threshold-like changes as emergent abilities that cannot be extrapolated from smaller models. Schaeffer et al. argue that at least many reported cases are induced by discontinuous evaluation metrics and that continuous metrics reveal smoother scaling. This is primarily a methodological disagreement about measurement and interpretation, not a claim that scaling never improves performance."
+}

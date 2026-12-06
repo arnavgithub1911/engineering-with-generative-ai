@@ -1,0 +1,7 @@
+pair_id,strategy,gold_conflict_type,predicted_conflict_type,type_correct,claim_correct_manual,explanation_score_1_to_5,review_notes
+pair1,zero_shot,methodological_disagreement,definition_scope_mismatch,false,,,Complete the two manual columns after reviewing the run.
+pair1,structured_comparison,methodological_disagreement,definition_scope_mismatch,false,,,Complete the two manual columns after reviewing the run.
+pair2,zero_shot,methodological_disagreement,methodological_disagreement,true,,,Complete the two manual columns after reviewing the run.
+pair2,structured_comparison,methodological_disagreement,definition_scope_mismatch,false,,,Complete the two manual columns after reviewing the run.
+pair3,zero_shot,definition_scope_mismatch,methodological_disagreement,false,,,Complete the two manual columns after reviewing the run.
+pair3,structured_comparison,definition_scope_mismatch,definition_scope_mismatch,true,,,Complete the two manual columns after reviewing the run.

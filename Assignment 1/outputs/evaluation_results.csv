@@ -1,0 +1,7 @@
+﻿pair_id,strategy,gold_conflict_type,predicted_conflict_type,type_correct,claim_correct_manual,explanation_score_1_to_5,review_notes
+pair1,zero_shot,methodological_disagreement,definition_scope_mismatch,false,yes,4,Captures the metric-choice versus genuine-emergence dispute; category is misclassified.
+pair1,structured_comparison,methodological_disagreement,definition_scope_mismatch,false,yes,3,"The disputed Paper A claim and Paper B metric critique are described, but the explanation is general and category is wrong."
+pair2,zero_shot,methodological_disagreement,methodological_disagreement,true,yes,4,Correct 70%/93% figures and identifies Ullman’s task-variation challenge; category matches the gold label.
+pair2,structured_comparison,methodological_disagreement,definition_scope_mismatch,false,yes,4,Explicitly contrasts canonical-task success with failures under small variations; the category is misclassified.
+pair3,zero_shot,definition_scope_mismatch,methodological_disagreement,false,yes,2,"Identifies the broad disagreement, but the explanation incorrectly changes the reported ~20% gain to 2.0%."
+pair3,structured_comparison,definition_scope_mismatch,definition_scope_mismatch,true,no,2,The claim corrupts the ~20% figure as “2:0%”; explanation also mischaracterises Self-Refine feedback as external.

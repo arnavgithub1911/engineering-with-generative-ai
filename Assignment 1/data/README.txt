@@ -1,0 +1,1 @@
+The runner uses the abstracts stored in paper_pairs.json. The same text is passed to both prompt strategies to isolate prompt differences. For full-text evidence, consult the linked PDFs in each JSON record. Pair 2 deliberately uses Kosinski arXiv v1 because the initial working-paper title and reported percentages differ from the later revised/published version.

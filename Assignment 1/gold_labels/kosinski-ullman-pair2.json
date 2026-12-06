@@ -1,0 +1,21 @@
+{
+  "pair_id": "kosinski-ullman-pair2",
+  "domain": "Computer science / cognitive science",
+  "paper_a": {
+    "title": "Theory of Mind May Have Spontaneously Emerged in Large Language Models",
+    "authors": "Michal Kosinski",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2302.02083v1"
+  },
+  "paper_b": {
+    "title": "Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks",
+    "authors": "Tomer Ullman",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2302.08399v1"
+  },
+  "conflicting_claim": "Whether strong performance by GPT-family models on classic false-belief vignettes is evidence of robust Theory-of-Mind-like belief attribution.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Kosinski (2023), arXiv v1 abstract and Study 3: models published before 2022 show virtually no ability; GPT-3 davinci-002 solves 70% and davinci-003 solves 93% of the ToM tasks. The paper interprets the increase as possible emergence of ToM-like behaviour. The v1 abstract does not report a GPT-4 95% result.",
+  "evidence_b": "Ullman (2023), Sections 2.1–2.2 and Figures 1–2: tests variations of unexpected-contents and unexpected-transfer vignettes (including changes to perceptual access, labels and testimony) and reports that small changes can reverse the expected belief attribution.",
+  "explanation": "Kosinski’s initial study interprets strong performance on classic false-belief tasks by the newer GPT-3 versions as evidence that ToM-like behaviour may have emerged. Ullman probes the robustness of this purported success and reports that small changes to the vignettes can reverse expected answers. The disagreement concerns what success on canonical prompts establishes: average performance on standard tasks versus robust belief tracking under controlled variations. Ullman does not show that every model fails every ToM task; he challenges the strength of the inference from the original benchmark."
+}

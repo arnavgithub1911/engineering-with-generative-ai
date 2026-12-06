@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair2",
+  "strategy": "structured_comparison",
+  "provider": "ollama",
+  "model": "qwen3:4b",
+  "conflicting_claim": "Paper A claims that large language models (LLMs) like GPT-3 (davinci-002 and davinci-003) show significant Theory-of-Mind (ToM) ability with 70% and 93% success rates on false-belief tasks, respectively, suggesting ToM-like ability may have emerged as a by-product of language skill improvements. Paper B claims that LLMs fail on trivial alterations to ToM tasks, arguing that evaluation should use a skeptical default and that outlying failure cases should outweigh average success rates.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A focuses on specific false-belief tasks with LLMs from 2022, reporting high success rates for GPT-3 versions. Paper B challenges the validity of these results by showing that minor task alterations can reverse outcomes, implying that the original evaluation metrics or task design may not capture robust ToM ability. The conflict arises from differing interpretations of how ToM is evaluated and what constitutes a valid measure of To: the scope of the tasks and the definition of successful ToM performance."
+}
